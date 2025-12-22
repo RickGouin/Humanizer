@@ -578,7 +578,7 @@ $hasOutput = trim($outputText) !== '';
 <div>
     <div class="field-header">
         <label for="input-text">Input Text</label>
-        <button type="button" class="btn-copy" data-target="input-text">Copy</button>
+        <button type="button" class="btn-copy" data-target="input-text" aria-label="Copy input text" title="Copy">📋</button>
     </div>
     <textarea id="input-text" name="input_text"><?php echo htmlspecialchars($inputText); ?></textarea>
 
@@ -615,7 +615,7 @@ $hasOutput = trim($outputText) !== '';
 <div class="output-wrapper">
     <div class="field-header">
         <label for="output-text">Humanized Output</label>
-        <button type="button" class="btn-copy" data-target="output-text">Copy</button>
+        <button type="button" class="btn-copy" data-target="output-text" aria-label="Copy output text" title="Copy">📋</button>
     </div>
     <textarea id="output-text" readonly><?php echo htmlspecialchars($outputText); ?></textarea>
 
